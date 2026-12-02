@@ -1,7 +1,7 @@
 # Linneaus University Internet of Things Project - Climate Measurer
 
 + **Climate Measurer**
-+ **Olivia Svensson - os222ui**
++ **Olivia von Schilling - os222ui**
 + **Measuring temperature, light, and humidity.**
 + **Time taken to do this project: approximately 25hrs total**
 
